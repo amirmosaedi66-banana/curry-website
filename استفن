@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stephen Curry | زندگی یک اسطوره</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080808;
+    color: white;
+    font-family: 'Vazirmatn', sans-serif;
+}
+
+header {
+    height: 75px;
+    background: #101010;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    border-bottom: 1px solid #292929;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    color: #ffba00;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 25px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #ffba00;
+}
+
+.hero {
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    background:
+    linear-gradient(90deg, #080808 15%, #080808bb 55%, #08080855),
+    url('https://images.unsplash.com/photo-1546519638-68e109498ffc?w=1600')
+    center/cover;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 7vw, 75px);
+    color: #ffba00;
+    line-height: 1.4;
+}
+
+.hero h2 {
+    font-size: 25px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    color: #ccc;
+    line-height: 2.2;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background: #ffba00;
+    color: black;
+    padding: 13px 30px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+section {
+    padding: 85px 10%;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 35px;
+    color: #ffba00;
+    margin-bottom: 45px;
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about img {
+    width: 100%;
+    border-radius: 15px;
+    border: 2px solid #ffba00;
+}
+
+.about p {
+    color: #ccc;
+    line-height: 2.4;
+    font-size: 17px;
+}
+
+.stats {
+    background: #111;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.stat-card {
+    background: #1b1b1b;
+    padding: 35px 15px;
+    text-align: center;
+    border-radius: 12px;
+    border-bottom: 3px solid #ffba00;
+}
+
+.stat-card h3 {
+    color: #ffba00;
+    font-size: 35px;
+}
+
+.stat-card p {
+    color: #ccc;
+    margin-top: 10px;
+}
+
+.timeline {
+    border-right: 3px solid #ffba00;
+    padding-right: 30px;
+}
+
+.timeline-item {
+    margin-bottom: 35px;
+}
+
+.timeline-item h3 {
+    color: #ffba00;
+    margin-bottom: 10px;
+}
+
+.timeline-item p {
+    color: #ccc;
+    line-height: 2;
+}
+
+.awards {
+    background: #111;
+}
+
+.award-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.award {
+    background: #1b1b1b;
+    padding: 25px;
+    border-radius: 10px;
+    border-right: 4px solid #ffba00;
+}
+
+.award h3 {
+    color: #ffba00;
+    margin-bottom: 10px;
+}
+
+footer {
+    background: #050505;
+    text-align: center;
+    padding: 30px;
+    color: #888;
+    border-top: 1px solid #222;
+}
+
+@media(max-width: 750px) {
+    header {
+        padding: 15px;
+        height: auto;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .award-list {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">STEPHEN CURRY</div>
+    <nav>
+        <a href="#home">خانه</a>
+        <a href="#about">زندگی</a>
+        <a href="#career">مسیر حرفه‌ای</a>
+        <a href="#awards">افتخارات</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="hero-content">
+        <h1>STEPHEN CURRY</h1>
+        <h2>مردی که تاریخ بسکتبال را تغییر داد</h2>
+        <p>
+            استفن کری یکی از تأثیرگذارترین بازیکنان تاریخ NBA است.
+            او با مهارت فوق‌العاده در پرتاب سه‌امتیازی،
+            سبک جدیدی از بسکتبال را به جهان معرفی کرد.
+        </p>
+        <a href="#about" class="btn">شروع داستان</a>
+    </div>
+</div>
+
+<section id="about">
+    <h2 class="section-title">زندگی استفن کری</h2>
+
+    <div class="about">
+        <div>
+            <p>
+                واردل استفن کری دوم در تاریخ ۱۴ مارس ۱۹۸۸
+                در شهر آکرون ایالت اوهایو آمریکا متولد شد.
+                پدرش دل کری بازیکن حرفه‌ای بسکتبال بود.
+
+                استفن از دوران کودکی به بسکتبال علاقه داشت
+                و در کنار پدرش با دنیای این ورزش آشنا شد.
+
+                او در دانشگاه دیویدسون بازی کرد و سپس در سال ۲۰۰۹
+                به تیم گلدن استیت وریرز پیوست.
+
+                کری با تمرین، تلاش و پشتکار توانست به یکی از
+                بزرگ‌ترین ستاره‌های تاریخ بسکتبال تبدیل شود.
+            </p>
+        </div>
+
+        <div>
+            <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=900"
+                 alt="زمین بسکتبال">
+        </div>
+    </div>
+</section>
+
+<section class="stats">
+    <h2 class="section-title">اطلاعات و آمار</h2>
+
+    <div class="stats-grid">
+        <div class="stat-card">
+            <h3>1988</h3>
+            <p>سال تولد</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>2009</h3>
+            <p>ورود به NBA</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>4</h3>
+            <p>قهرمانی NBA</p>
+        </div>
+
+        <div class="stat-card">
+            <h3>2</h3>
+            <p>جایزه MVP فصل</p>
+        </div>
+    </div>
+</section>
+
+<section id="career">
+    <h2 class="section-title">مسیر حرفه‌ای</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+            <h3>1988 - تولد</h3>
+            <p>تولد استفن کری در شهر آکرون آمریکا.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>2006 - دانشگاه دیویدسون</h3>
+            <p>شروع درخشش او در بسکتبال دانشگاهی.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>2009 - ورود به NBA</h3>
+            <p>انتخاب توسط گلدن استیت وریرز در درفت NBA.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>2015 - اولین قهرمانی</h3>
+            <p>کسب اولین قهرمانی NBA با گلدن استیت.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>2016 - تاریخ‌سازی</h3>
+            <p>ثبت رکورد ۴۰۲ پرتاب سه‌امتیازی موفق در یک فصل عادی NBA.</p>
+        </div>
+
+        <div class="timeline-item">
+            <h3>2022 - قهرمانی چهارم</h3>
+            <p>کسب چهارمین قهرمانی NBA و اولین جایزه MVP فینال.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="awards" id="awards">
+    <h2 class="section-title">افتخارات بزرگ</h2>
+
+    <div class="award-list">
+
+        <div class="award">
+            <h3>🏆 چهار قهرمانی NBA</h3>
+            <p>سال‌های 2015، 2017، 2018 و 2022</p>
+        </div>
+
+        <div class="award">
+            <h3>⭐ دو جایزه MVP</h3>
+            <p>بهترین بازیکن فصل در سال‌های 2015 و 2016</p>
+        </div>
+
+        <div class="award">
+            <h3>🔥 MVP فینال NBA</h3>
+            <p>کسب جایزه بهترین بازیکن فینال در سال 2022</p>
+        </div>
+
+        <div class="award">
+            <h3>🥇 مدال طلای المپیک</h3>
+            <p>قهرمانی همراه تیم ملی آمریکا در المپیک 2024</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>STEPHEN CURRY | THE LEGEND OF BASKETBALL</p>
+    <p>طراحی شده با عشق به دنیای بسکتبال 🏀</p>
+</footer>
+
+</body>
+</html>
